@@ -3,9 +3,9 @@
 with lib;
 {
   imports = [
-    ./bettercmdtab.nix
     ./firefox.nix
     ./ghostty.nix
+    ./vorssaint.nix
     ./vscode.nix
   ];
 

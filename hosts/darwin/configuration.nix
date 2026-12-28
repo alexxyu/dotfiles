@@ -44,7 +44,7 @@
           };
 
           apps.ghostty.enable = true;
-          apps.bettercmdtab.enable = true;
+          apps.vorssaint.enable = true;
         };
     };
     extraSpecialArgs = {

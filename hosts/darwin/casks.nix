@@ -12,19 +12,15 @@
   # media
   "spotify"
   "vlc"
-  "finetune"
 
   # misc
-  "appcleaner"
-  "bettercmdtab"
   "logi-options+"
   "localsend"
-  "maccy"
-  "mos"
   "qlmarkdown"
   "radix"
   "raycast"
   "syntax-highlight"
   "thaw"
   "the-unarchiver"
+  "vorssaint"
 ]
